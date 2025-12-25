@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaxsiy Poerfolio</title>
+    <meta name="description" content="Abdullayev Bobomurod — frontend developer portfolio. HTML, CSS, JavaScript, responsive design and projects.">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%25%22 height=%22100%25%22 fill=%22%2300e0d1%22/><text x=%2250%25%22 y=%2255%25%22 font-size=%2248%22 text-anchor=%22middle%22 fill=%22%23001212%22 font-family=%22Poppins,Arial%22>AB</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <div id="home" class="bg-img">
+        <nav class="navbar">
+            <div class="logo">PORTFOLIO</div>
+            <button class="nav-toggle" aria-label="Открыть меню"><span class="hamburger"></span></button>
+            <ul class="nav-menu">
+                <li><a href="#home">Bosh sahifa</a></li>
+                <li><a href="#about">Men haqimda</a></li>
+                <li><a href="#skills-section">Skills</a></li>
+                <li><a href="#projects">Portfolio</a></li>
+                <li><a href="#why-me">Nima Uchun</a></li>
+                <li><a href="#comments">Fikrlar</a></li>
+                <li><a href="#collaborate">Bog'lanish</a></li>
+                <li><a href="tel:+998701062123">+998 70 106 21 23</a></li>
+            </ul>
+        </nav>
+        <div class="container">
+            <header class="header animate-on-load">
+                <div class="header-p animate-fade-left" style="animation-delay: 0.1s">
+                    <h1>Abdullayev Bobomurod</h1>
+                    <p class="text">
+                        Assalomu alaykum, mening ismim Bobomurod. Men hozirda Namanagan viloyatidagi Sinergiya texnikumining 2-kurs talabasiman. Frontend dasturlash bo'yicha boshlang'ich dasturchiman. "BU portfolio dasturlashni mukammal o'rganish uchun yaratildi"
+                    </p>
+                    <a href="#services" class="link">Xizmatlar</a>
+                </div>
+                <div class="header-media animate-fade-right" style="animation-delay: 0.3s">
+                    <div class="img-box">
+                        <img src="./images/portfolio2.jpg" alt="Rasm" class="image">
+                    </div>
+                    <div class="tech-buttons">
+                        <button class="tech-btn">
+                            <span class="btn-icon">⚡</span>
+                            <span class="btn-text">Clickup</span>
+                        </button>
+                        <button class="tech-btn">
+                            <span class="btn-icon">📦</span>
+                            <span class="btn-text">Dropbox</span>
+                        </button>
+                        <button class="tech-btn">
+                            <span class="btn-icon">🔄</span>
+                            <span class="btn-text">Elastic</span>
+                        </button>
+                        <button class="tech-btn">
+                            <span class="btn-icon">💳</span>
+                            <span class="btn-text">Stripe</span>
+                        </button>
+                    </div>
+                </div>
+            </header>
+        </div>
+    </div>
+
+    <section id="services" class="services">
+    <h2 class="section-title">Xizmatlar</h2>
+
+    <div class="services-box">
+        <div class="service-card animate-scale-up" style="animation-delay: 0.2s">
+            <h3>Frontend</h3>
+            <p>HTML, CSS, JavaScript asosida saytlar</p>
+        </div>
+
+        <div class="service-card animate-scale-up" style="animation-delay: 0.35s">
+            <h3>Responsive</h3>
+            <p>Telefon, planshet, desktop moslashuv</p>
+        </div>
+
+        <div class="service-card animate-scale-up" style="animation-delay: 0.5s">
+            <h3>UI Dizayn</h3>
+            <p>Figma dizaynlarni kodga o‘tkazish</p>
+            </div>
+        </div>
+        </section>
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">O'zim haqimda</h2>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        Assalomu alaykum! Men Abdullayev Bobomurod — frontend dasturchi bo‘lish yo‘lida o‘rganayotgan talaba. Web-texnologiyalar, dizayn va responsiv layoutlar bilan ishlashni yaxshi ko‘raman. Bu bo‘limda qisqacha malakam va maqsadlarimni ko‘rishingiz mumkin.
+                    </p>
+                    <ul>
+                        <li>HTML / CSS / JS — asosiy vositalar</li>
+                        <li>Responsive design va cross-browser tekshirish</li>
+                        <li>Figma → Code — UI implementatsiya</li>
+                    </ul>
+                </div>
+                <div class="about-photo">
+                    <img src="./images/portfolio uchun.jpg" alt="Rasm" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills-section" class="skills">
+        <div class="container">
+            <h1 class="section-title">Skills</h1>
+            
+            <div class="skills-content">
+                <div class="skills-description">
+                    <h3>Men qanday texnologiyalarda ishlayapman:</h3>
+                    <ul class="skills-list">
+                        <li>Veb-sahifalarni semantik yaratish</li>
+                        <li>CSS / CSS3 – dizayn va layout, Flexbox, Grid </li>
+                        <li>JavaScript – interaktiv elementlar, DOM manipulyatsiya</li>
+                        <li>React – komponentlar va frontend framework</li>
+                        <li>Responsive Design – mobil, planshet va desktopga moslashuv</li>
+                        <li>Git / GitHub – kodni boshqarish va versiyalarni saqlash</li>
+                        <li>UI/UX Design – Figma yoki dizayn loyihalarini kodga aylantirish</li>
+                    </ul>
+                </div>
+                
+                <div class="skills-bars">
+                    <h3>Texnologiyalar bo'yicha darajam:</h3>
+                    <div class="skills-grid">
+                        <div class="skill">
+                            <div class="skill-head"><span>HTML/CSS</span><span>90%</span></div>
+                            <div class="skill-bar"><div class="skill-fill" data-fill="90"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-head"><span>JavaScript</span><span>70%</span></div>
+                            <div class="skill-bar"><div class="skill-fill" data-fill="70"></div></div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-head"><span>React</span><span>50%</span></div>
+                            <div class="skill-bar"><div class="skill-fill" data-fill="50"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Mening loyihalarim</h2>
+            <div class="project-grid">
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="./images/bmwpng.jpg" alt="project 1">
+                        <figcaption class="project-overlay">
+                            <h3>Project 1</h3>
+                            <p>Oddiy portfolio sahifa — HTML/CSS/JS.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-outline">Live</a>
+                                <a href="#" class="btn-outline">Code</a>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="./images/bmw3.jpg" alt="project 2">
+                        <figcaption class="project-overlay">
+                            <h3>Project 2</h3>
+                            <p>Responsive landing page — mobil va desktop uchun optimallashtirilgan.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-outline">Live</a>
+                                <a href="#" class="btn-outline">Code</a>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </article>
+
+                <article class="project-card">
+                    <figure class="project-media">
+                        <img src="./images/bmw4.jpg" alt="project 3">
+                        <figcaption class="project-overlay">
+                            <h3>Project 3</h3>
+                            <p>UI-копирование макета из Figma — pikselga yaqin natija.</p>
+                            <div class="project-links">
+                                <a href="#" class="btn-outline">Live</a>
+                                <a href="#" class="btn-outline">Code</a>
+                            </div>
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section id="testimonials" class="testimonials">
+        <div class="container">
+            <h2 class="section-title">Fikr-mulohazalar</h2>
+            <div class="test-grid">
+                <blockquote class="test-card">“Bobomurod bilan ishlash oson va samarali bo‘ldi — dizaynni kodga tez o‘tkazdi.”<cite>— Mijoz</cite></blockquote>
+                <blockquote class="test-card">“Yaxshi responsive va toza kod — loyiha muddatida tugadi.”<cite>— Hamkor</cite></blockquote>
+                <blockquote class="test-card">“Tezkor muloqot va professional yondashuv.”<cite>— Dizayner</cite></blockquote>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="experience">
+        <div class="container">
+            <h2 class="section-title">Tajriba</h2>
+            <div class="experience-intro">
+                <p>Men frontend dasturlashda aktiv ravishda o'rganayotgan talabaman. Quyida mening o'rganish va rivojlanish yo'limning asosiy bosqichlari keltirilgan:</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker">📅</div>
+                    <div class="timeline-content">
+                        <strong>2024</strong>
+                        <p>Frontend asoslari — HTML/CSS/JavaScript</p>
+                        <span class="timeline-tag">Boshlang'ich</span>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker">📅</div>
+                    <div class="timeline-content">
+                        <strong>2025</strong>
+                        <p>Responsive Design va Figma to Code</p>
+                        <span class="timeline-tag">Chuqur o'rganish</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="education" class="education">
+        <div class="container">
+            <h2 class="section-title">Ta'lim</h2>
+            <div class="education-intro">
+                <p>Men o'z bilimlarni mustahkamlab borish uchun turli xil o'quv manbalaridan foydalanyapman. Akademik ta'limdan tashqari, online platformalarda ham faol o'z-o'zini ta'lim berayapman.</p>
+            </div>
+            <div class="education-grid">
+                <div class="edu-card">
+                    <div class="edu-icon">🎓</div>
+                    <h3>Sinergiya Texnikumi</h3>
+                    <p class="edu-year">2023 – Hozirgi vaqt</p>
+                    <p>Frontend dasturlash va web-texnologiyalar bo'yicha 2-kurs talabasi</p>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon">💻</div>
+                    <h3>Online Kurslar</h3>
+                    <p class="edu-year">2024 – Hozirgi vaqt</p>
+                    <p>React, JavaScript va responsive design bo'yicha o'z-o'zini ta'lim</p>
+                </div>
+                <div class="edu-card">
+                    <div class="edu-icon">🏆</div>
+                    <h3>Sertifikatlar</h3>
+                    <p class="edu-year">2024 – 2025</p>
+                    <p>HTML/CSS, JavaScript va Web Design sertifikatlar</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Yutuqlar</h2>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">10+</div>
+                    <p>Yakunlangan loyihalar</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">50+</div>
+                    <p>Qoniqtirilgan kliyentlar</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">2+</div>
+                    <p>Yillik tajriba</p>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">100%</div>
+                    <p>Loyallik va professionalizm</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="tools" class="tools">
+        <div class="container">
+            <h2 class="section-title">Vositalar va Texnologiyalar</h2>
+            <div class="tools-grid">
+                <div class="tool-item" style="animation-delay: 0.1s">
+                    <div class="tool-icon">📱</div>
+                    <p>HTML5 & CSS3</p>
+                </div>
+                <div class="tool-item" style="animation-delay: 0.2s">
+                    <div class="tool-icon">⚡</div>
+                    <p>JavaScript</p>
+                </div>
+                <div class="tool-item" style="animation-delay: 0.3s">
+                    <div class="tool-icon">⚛️</div>
+                    <p>React</p>
+                </div>
+                <div class="tool-item" style="animation-delay: 0.4s">
+                    <div class="tool-icon">🎨</div>
+                    <p>Figma</p>
+                </div>
+                <div class="tool-item" style="animation-delay: 0.5s">
+                    <div class="tool-icon">🔗</div>
+                    <p>Git & GitHub</p>
+                </div>
+                <div class="tool-item" style="animation-delay: 0.6s">
+                    <div class="tool-icon">📦</div>
+                    <p>Responsive Design</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section class="testimonials-enhanced">
+        <div class="container">
+            <h2 class="section-title">Kliyentlar va Hamkorlar Fikri</h2>
+            <div class="testimonials-carousel">
+                <div class="testimonial-item">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Bobomurod o'z ishiga juda mas'ul. Loyiha muddatida tugadi va kod sifati juda yuqori."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div>
+                            <p class="author-name">Alisher Turg'unov</p>
+                            <p class="author-role">Veb-sayt Egasi</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Responsiv dizayn va cross-browser tekshiruv — hammasini mukammal qildi."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👩</div>
+                        <div>
+                            <p class="author-name">Dilbar Xusainova</p>
+                            <p class="author-role">Dizayner</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-item">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"JavaScript da professionalizmi hammasini yechdi. Har bir bug tez reparatsiya qilindi."</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">👨</div>
+                        <div>
+                            <p class="author-name">Javohir Abdullayev</p>
+                            <p class="author-role">Loyiha Menejeri</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="comments" class="comments-section">
+        <div class="container">
+            <h2 class="section-title">Fikr va Mulohazalar</h2>
+            <div class="comments-content">
+                <div class="comments-form-wrapper">
+                    <h3>O'z fikringizni bildiring</h3>
+                    <form id="comments-form" class="comments-form">
+                        <div class="form-group">
+                            <input type="text" name="name" placeholder="Ismingiz" required />
+                        </div>
+                        <div class="form-group">
+                            <input type="email" name="email" placeholder="Email" required />
+                        </div>
+                        <div class="form-group">
+                            <textarea name="comment" placeholder="O'z mulohazangizni yozing..." rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Yuborish</button>
+                    </form>
+                </div>
+                
+                <div class="comments-list">
+                    <h3>Boshqa foydalanuvchilarning fikrlari</h3>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <strong>Muhammad Ali</strong>
+                            <span class="comment-date">2025-12-20</span>
+                        </div>
+                        <p class="comment-text">Juda chiroyli portfolio! Dizayn va funksionalligi o'zaro muxlasda.</p>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <strong>Zarina Karim</strong>
+                            <span class="comment-date">2025-12-18</span>
+                        </div>
+                        <p class="comment-text">Animatsiyalar va hover effektlari jozibadir. Profesional ko'rinadi!</p>
+                    </div>
+                    <div class="comment-item">
+                        <div class="comment-header">
+                            <strong>Rustam Qo'ch</strong>
+                            <span class="comment-date">2025-12-15</span>
+                        </div>
+                        <p class="comment-text">Responsive dizayn juda yaxshi. Mobil versiyada ham ko'rinadi.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="process" class="process">
+        <div class="container">
+            <h2 class="section-title">Mening Jarayonim</h2>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">1</div>
+                    <h3>Qabul qilish</h3>
+                    <p>Loyihaning barcha talablarini batafsil tushunib olish</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">2</div>
+                    <h3>Dizayn</h3>
+                    <p>Mockup va wireframe tayyorlash</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">3</div>
+                    <h3>Dasturlash</h3>
+                    <p>Toza va samarali kod yozish</p>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">4</div>
+                    <h3>Test va Jino</h3>
+                    <p>Tekshirish va turli browser'da sinash</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container cta-box">
+            <div>
+                <h2>Yangi loyiha boshlaylik?</h2>
+                <p>Tezkor hamkorlik uchun Telegram orqali murojaat qiling yoki quyidagi tugmaga bosing.</p>
+            </div>
+            <div><a href="#collaborate" class="btn-primary large">Keling Hamkorlik Qilamiz</a></div>
+        </div>
+    </section>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div>
+                <h4>Kontakt</h4>
+                <p>Tel: <a href="tel:+998701062123">+998 70 106 21 23</a></p>
+                <p>Email: <a href="mailto:xurshidpubg@mail.com">xurshidpubg@mail.com</a></p>
+                <form id="contact-form" class="footer-contact">
+                    <input type="text" name="name" placeholder="Ismingiz" required />
+                    <input type="email" name="email" placeholder="Email" required />
+                    <textarea name="message" placeholder="Xabar" rows="3" required></textarea>
+                    <button type="submit" class="btn-primary">Yuborish</button>
+                </form>
+            </div>
+            <div>
+                <h4>Krug</h4>
+                <p>Manzil: Namanagan</p>
+            </div>
+            <div>
+                <h4>Social</h4>
+                <p><a href="#">Telegram</a> · <a href="#">GitHub</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">© 2025 Abdullayev Bobomurod. Barcha huquqlar himoyalangan.</div>
+        </div>
+    </footer>
+
+    <section class="blog">
+        <h3 class="section-title">МОЙ БЛОГ</h3>
+    </div>
+    <div class="blog-img">
+        <img src="./images/moy blog.jpg" alt="#" class="img-blog">
+        <img src="./images/moy-blog.jpg" alt="#" class="img-blog">
+        <div class="blog-text">
+            <h3>Mening blogim</h3>
+Bu yerda men o‘rganayotgan bilimlarim, frontend dasturlash bo‘yicha tajribalarim va kundalik rivojlanish jarayonimni ulashib boraman. Yangiliklar va foydali postlar uchun ijtimoiy tarmoqlarimni kuzatib boring.
+        </div>
+    </div>
+    </section>
+
+    <section id="why-me" class="why-me">
+        <div class="container">
+            <h2 class="section-title">Nima Uchun Meni Tanlash Kerak</h2>
+            <div class="why-me-grid">
+                <div class="why-me-card">
+                    <div class="why-me-icon">⚡</div>
+                    <h3>Tez va Samaral</h3>
+                    <p>Tezlikni saqlab mahsulot sifatini yo'qotmay, belgilangan muddat ichida loyihani yakunlayman.</p>
+                </div>
+                <div class="why-me-card">
+                    <div class="why-me-icon">🎯</div>
+                    <h3>Muammoning Yechimi</h3>
+                    <p>Sizning muammolaringizni diqqat bilan tinglayman va eng optimal yechimni topaman.</p>
+                </div>
+                <div class="why-me-card">
+                    <div class="why-me-icon">🔧</div>
+                    <h3>Zamonaviy Texnologiyalar</h3>
+                    <p>HTML5, CSS3, JavaScript va boshqa zamonaviy vositalardan foydalanib ishlab boraman.</p>
+                </div>
+                <div class="why-me-card">
+                    <div class="why-me-icon">📱</div>
+                    <h3>Responsive Dizayn</h3>
+                    <p>Barcha jihozlarda (telefon, planshet, kompyuter) to'g'ri ko'rinish ta'minlaydi.</p>
+                </div>
+                <div class="why-me-card">
+                    <div class="why-me-icon">🤝</div>
+                    <h3>Sog'lom Muloqot</h3>
+                    <p>Har vaqt sizning savollaringizga javob berib, muammolarni hal qilib boraman.</p>
+                </div>
+                <div class="why-me-card">
+                    <div class="why-me-icon">✨</div>
+                    <h3>Professional Yo'l</h3>
+                    <p>Barcha loyihalarimda professionalizm va sifatni yo'qotmayotgan holda ishlab boraman.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="collaborate" class="collaborate">
+        <div class="container">
+            <h2 class="section-title">Keling Hamkorlik Qilammiz</h2>
+            <div class="collaborate-content">
+                <div class="collab-text">
+                    <p>Agar siz mening xizmatlariga qiziqsangiz yoki hamkorlik qilmoqchi bo'lsangiz, menga Telegram orqali yozing!</p>
+                    <p><strong>Telegram: @AbdullayevBobomurod1</strong></p>
+                </div>
+                <div class="qr-code">
+                    <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=https://t.me/AbdullayevBobomurod1" alt="Telegram QR Code" />
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <button id="backToTop" aria-label="Back to top">↑</button>
+
+    <script>
+        (function(){
+            // Mobile nav toggle
+            const btn = document.querySelector('.nav-toggle');
+            const nav = document.querySelector('.navbar');
+            const menu = document.querySelector('.nav-menu');
+            if(btn && nav && menu){
+                btn.addEventListener('click', ()=>{
+                    nav.classList.toggle('nav-open');
+                    btn.classList.toggle('open');
+                });
+                menu.querySelectorAll('a').forEach(a=>a.addEventListener('click', ()=>{
+                    if(nav.classList.contains('nav-open')){
+                        nav.classList.remove('nav-open');
+                        btn.classList.remove('open');
+                    }
+                }));
+            }
+
+            // Back to top button
+            const backBtn = document.getElementById('backToTop');
+            window.addEventListener('scroll', ()=>{
+                if(window.scrollY > 400){
+                    backBtn.classList.add('visible');
+                } else {
+                    backBtn.classList.remove('visible');
+                }
+            });
+            backBtn.addEventListener('click', ()=>{
+                window.scrollTo({top:0,behavior:'smooth'});
+            });
+
+            // Active nav link on scroll
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            if('IntersectionObserver' in window){
+                const obs = new IntersectionObserver(entries=>{
+                    entries.forEach(entry=>{
+                        const id = entry.target.id;
+                        const link = document.querySelector('.nav-menu a[href="#'+id+'"]');
+                        if(entry.isIntersecting){
+                            navLinks.forEach(l=>l.classList.remove('active'));
+                            if(link) link.classList.add('active');
+                        }
+                    });
+                },{threshold:0.5});
+                sections.forEach(s=>obs.observe(s));
+            }
+
+            // Contact form -> open mail client via mailto
+            const form = document.getElementById('contact-form');
+            if(form){
+                form.addEventListener('submit', (e)=>{
+                    e.preventDefault();
+                    const name = form.querySelector('[name="name"]').value.trim();
+                    const email = form.querySelector('[name="email"]').value.trim();
+                    const message = form.querySelector('[name="message"]').value.trim();
+                    const subject = encodeURIComponent('Hamkorlik: ' + (name || 'Kontakt'));
+                    const body = encodeURIComponent('Ism: '+name+"\nEmail: "+email+"\n\n"+message);
+                    window.location.href = `mailto:xurshidpubg@mail.com?subject=${subject}&body=${body}`;
+                });
+            }
+
+            // Skills animate when visible
+            const skillFills = document.querySelectorAll('.skill-fill');
+            if(skillFills.length && 'IntersectionObserver' in window){
+                const sObs = new IntersectionObserver(entries=>{
+                    entries.forEach(en=>{
+                        if(en.isIntersecting){
+                            const el = en.target;
+                            const val = el.getAttribute('data-fill') || '0';
+                            el.style.width = val + '%';
+                            sObs.unobserve(el);
+                        }
+                    });
+                },{threshold:0.4});
+                skillFills.forEach(f=>sObs.observe(f));
+            }
+
+            // Helper to reliably restart CSS animations
+            function restartAnimation(el, animation){
+                if(!el) return;
+                el.style.animation = 'none';
+                // force reflow to restart animation
+                void el.offsetWidth;
+                el.style.animation = animation;
+            }
+
+            // Prepare elements hidden on load; JS will trigger animations when sections enter viewport
+            window.addEventListener('load', ()=>{
+                document.querySelectorAll('.project-card, .edu-card, .stat-box, .tool-item, .testimonial-item, .process-step, .donate-single-card, .comment-item, .timeline-item, .test-card, .service-card, .skill, .experience-intro, .education-intro, .about-text, .about-photo, .skills-list li').forEach((el)=>{
+                    el.style.opacity = '0';
+                    el.style.animation = 'none';
+                });
+
+                document.querySelectorAll('section').forEach((section)=>{
+                    const title = section.querySelector('.section-title');
+                    if(title){
+                        title.style.opacity = '0';
+                        title.style.animation = 'none';
+                    }
+                });
+            });
+
+            // Animate sections on scroll (Intersection Observer) - with entry and exit animations
+            if('IntersectionObserver' in window){
+                const sectionObserver = new IntersectionObserver((entries)=>{
+                    entries.forEach(entry=>{
+                        const section = entry.target;
+                        const title = section.querySelector('.section-title');
+                        const cards = section.querySelectorAll('.project-card, .edu-card, .stat-box, .tool-item, .testimonial-item, .process-step, .test-card, .timeline-item, .service-card, .skill, .donate-single-card, .comment-item, .experience-intro, .education-intro, .about-text, .about-photo, .skills-list li');
+                        
+                        if(entry.isIntersecting){
+                            // ENTERING section - play animations every time
+                            if(title){
+                                restartAnimation(title, 'slideDown 0.7s ease-out forwards');
+                                title.style.opacity = '1';
+                            }
+
+                            cards.forEach((card, idx)=>{
+                                const delay = 0.08 * (idx % 6);
+                                restartAnimation(card, `fadeInUp 0.6s ease-out ${delay}s forwards`);
+                                card.style.opacity = '1';
+                            });
+                        } else {
+                            // LEAVING section - fade out animations every time
+                            if(title){
+                                restartAnimation(title, 'fadeOut 0.5s ease-in forwards');
+                            }
+
+                            cards.forEach((card)=>{
+                                restartAnimation(card, 'fadeOut 0.5s ease-in forwards');
+                            });
+                        }
+                    });
+                }, {threshold:[0.5, 0]});
+                
+                document.querySelectorAll('section').forEach(section=>{
+                    sectionObserver.observe(section);
+                });
+            }
+        })();
+    </script>
+</body>
+</html>
